@@ -1,0 +1,12 @@
+proxy\ConvertResponse.class
+proxy\ObjectFactory.class
+proxy\GetCompteResponse.class
+proxy\Compte.class
+proxy\BanqueService.class
+tn\enicarthage\client\ClientWS.class
+proxy\BanqueWS.class
+proxy\Convert.class
+proxy\package-info.class
+proxy\GetComptesResponse.class
+proxy\GetCompte.class
+proxy\GetComptes.class
